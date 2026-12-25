@@ -1,0 +1,7 @@
+[tools]
+python = "3.12"
+uv = "latest"
+[tasks.venv-create]
+run = "uv venv"
+[tasks.inst]
+run = "uv sync --all-extras"
