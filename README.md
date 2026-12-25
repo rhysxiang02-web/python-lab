@@ -3,7 +3,7 @@ Codex 辅助示范，供独立复练。所有汇率均为教材示例，不是�
 
 ## 在这台 Mac 上
 原项目目录内双击“货币换算.command”或“21点.command”。换算器用浏览器打开，停止时按 Control+C。21 点用 h 要牌、s 停牌，y 再来。关闭后累计分数重置。
-启动器优先使用 .venv312（Python 3.12.16、Streamlit 1.69.0、uv 0.14.0）。备用 .venv 通过 --system-site-packages 复用 Anaconda Python 3.14 和 Streamlit 1.58.0，未修改 base。用 .venv312/bin/python -m unittest -v 复测。AppTest 已模拟界面操作，仍需用浏览器实测。
+启动器优先使用 .venv312（Python 3.12.16、Streamlit 1.69.0、uv 0.14.0）。备用 .venv 通过 --system-site-packages 复用 Anaconda Python 3.14 和 Streamlit 1.58.0，未修改 base。用 .venv312/bin/python -m unittest -v 复测。AppTest 已通过。2026-12-25 在本地浏览器实测扩展版，100 USD 换得 92 EUR，互换币种后输入 92 EUR 得到 100 USD。
 ## 换电脑或从压缩包开始
 在全新目录解压，先检查 mise.toml，在有网络和 mise 的环境中依次执行：
 ```sh
