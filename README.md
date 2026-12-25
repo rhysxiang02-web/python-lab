@@ -3,7 +3,7 @@ Codex 辅助示范，供独立复练。所有汇率均为教材示例，不是�
 
 ## 在这台 Mac 上
 原项目目录内双击“货币换算.command”或“21点.command”。换算器用浏览器打开，停止时按 Control+C。21 点用 h 要牌、s 停牌，y 再来。关闭后累计分数重置。
-本机 .venv 通过 --system-site-packages 复用 Anaconda Python 3.14 和 Streamlit 1.58.0，未修改 base。用 .venv/bin/python -m unittest -v 复测。AppTest 已模拟界面操作，仍需用浏览器实测。
+启动器优先使用 .venv312（Python 3.12.16、Streamlit 1.69.0、uv 0.14.0）。备用 .venv 通过 --system-site-packages 复用 Anaconda Python 3.14 和 Streamlit 1.58.0，未修改 base。用 .venv312/bin/python -m unittest -v 复测。AppTest 已模拟界面操作，仍需用浏览器实测。
 ## 换电脑或从压缩包开始
 在全新目录解压，先检查 mise.toml，在有网络和 mise 的环境中依次执行：
 ```sh
@@ -17,7 +17,7 @@ uv run streamlit run app.py
 uv run streamlit run app_ai_extended.py
 uv run python game.py
 ```
-课程工具链 Python 3.12 + uv 尚未实测。uv sync 解析依赖后生成 uv.lock，提交它可保留同一套版本。不要把 .venv 放进 Git。
+课程环境已通过 6 组测试及 uv lock --check。uv sync 解析依赖后生成 uv.lock，提交它可保留同一套版本。不要把 .venv 放进 Git。
 ## 从问题到程序
 - 例子：球场售票网站要报告上座率。先按场次确定开放座位数，排除退款和无效票，再按票号去重统计实际入场人数，最后除以开放座位数。若场地未开放，显示“无数据”。扫码事件直接计数会重复计算二次进场的人。
 - 课程外练习：计算退款订单占比。先筛已付款订单，再用订单编号匹配成功退款，去重后计数。四笔订单中两笔有退款，就是 50%，其中一笔分两次退也只计一次。可以用 Python 的集合验证去重。
